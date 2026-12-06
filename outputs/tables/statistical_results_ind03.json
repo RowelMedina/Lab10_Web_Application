@@ -1,0 +1,59 @@
+{
+  "ddof_convention": "Sample statistics (ddof=1)",
+  "units": {
+    "temperature": "deg C",
+    "elapsed_time": "hours (hr)",
+    "cooling_rate": "deg C / hr",
+    "variance_temperature": "(deg C)^2",
+    "variance_cooling_rate": "(deg C / hr)^2"
+  },
+  "temperature_stats": {
+    "count": 14884,
+    "mean": 10.1353,
+    "median": 11.0,
+    "std": 6.1591,
+    "var": 37.9344,
+    "iqr": 11.8,
+    "range": 24.0,
+    "skewness": -0.1134
+  },
+  "cooling_rate_stats": {
+    "count": 5404,
+    "mean": 0.0409,
+    "median": 0.0417,
+    "std": 0.0487,
+    "var": 0.0024,
+    "iqr": 0.0625,
+    "range": 0.4583,
+    "skewness": 0.9124
+  },
+  "correlation_elapsed_vs_temp": {
+    "method": "Pearson product-moment correlation coefficient (r)",
+    "r": 0.0675,
+    "n_pairs": 14884
+  },
+  "group_comparisons": [
+    {
+      "system_id": "USGS-04232034",
+      "n": 14884,
+      "temp_mean_c": 10.1353,
+      "temp_median_c": 11.0,
+      "temp_std_c": 6.1591,
+      "rate_mean_c_per_hr": 0.0409,
+      "rate_median_c_per_hr": 0.0417,
+      "time_start": "1995-09-30 00:00:00",
+      "time_end": "2010-09-29 00:00:00"
+    }
+  ],
+  "time_range": {
+    "start": "1995-09-30 00:00:00",
+    "end": "2010-09-29 00:00:00"
+  },
+  "interpretations": {
+    "descriptive": "Effluent temperature across 14884 cleaned records has mean 10.1353 deg C and median 11.0 deg C (SD 6.1591 deg C, variance 37.9344 (deg C)^2). Cooling rate averages 0.0409 deg C/hr (median 0.0417 deg C/hr); negative values indicate cooling over consecutive intervals while positive values indicate reheating or thermal influx.",
+    "distribution": "Temperature IQR is 11.8 deg C with skewness -0.1134; cooling rate IQR is 0.0625 deg C/hr with skewness 0.9124.",
+    "outliers": "129 interval cooling-rate observation(s) exceeded 1.5*IQR fences and were flagged rather than automatically dropped, as rapid shifts can reflect batch discharge changes or sensor transients.",
+    "correlation": "Pearson r between elapsed time (hr) and effluent temperature (deg C) is 0.06748775746218422 (linear association only; does not establish causation without flow and ambient thermal controls).",
+    "groups": "Compared 1 process system group(s) on the same effluent stream; differences in mean temperature and cooling rate reflect system-specific residence/sampling behavior within the observed window."
+  }
+}

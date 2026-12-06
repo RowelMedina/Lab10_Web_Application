@@ -1,0 +1,26 @@
+{
+  "topic_id": "IND-03",
+  "project_title": "Effluent Cooling Rates Across Process Streams (IND-03)",
+  "filter": {
+    "filter_expression": "system_id IN ['USGS-04232034'] (same process stream, >=5 observations per stream)",
+    "selected_systems": [
+      "USGS-04232034"
+    ],
+    "rows_after_filter": 16215
+  },
+  "cleaning": {
+    "rows_before_cleaning": 16215,
+    "duplicates_removed": 1331,
+    "missing_temperature_values": 0,
+    "unrecoverable_missing_excluded": 0,
+    "conversions_recorded": {
+      "temperature_conversion_failures": 0,
+      "timestamp_conversion_failures": 0
+    },
+    "invalid_values_flagged": 6,
+    "outliers_flagged_iqr": 129,
+    "rows_excluded": 1331,
+    "final_row_count": 14884
+  },
+  "generated_at_utc": "2026-12-06T03:21:02.514104Z"
+}
